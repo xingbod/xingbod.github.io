@@ -18,14 +18,12 @@ social: false # includes social icons at the bottom of the page
 
 research:
   enabled: true
-  image: research_overview.png
-  description: >
-    My research focuses on several key areas:
-    - **Image Processing**: Both medical and natural image processing
-    - **Deep Learning**: Advanced neural network architectures and applications
-    - **Computer Vision**: Object detection, recognition, and scene understanding
-    - **Pattern Recognition**: Biometric recognition and security
-    - **Privacy Protection**: Biometric template protection and privacy-preserving AI
+  description: |
+    My research focuses on three main directions:
+
+    - **LLM Agents and Multimodal AI**: research on agent applications, mechanisms, and optimization, together with multimodal learning and generation.
+    - **AI for Clinical Medicine, Food Science, and Life Sciences**: interdisciplinary AI research, with a primary focus on clinical medicine, food science, and life sciences.
+    - **AI Safety**: safety, robustness, privacy protection, and trustworthy deployment of AI systems.
 
 announcements:
   enabled: true # includes a list of news items

@@ -99,6 +99,49 @@
     filter: drop-shadow(0 5px 4px rgba(58, 40, 24, 0.15));
   }
 
+  .cat-pie-avatar .cat-art {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+  }
+
+  .cat-pie-avatar[data-speaker='orange'] .cat-orange .cat-art,
+  .cat-pie-avatar[data-speaker='white'] .cat-white .cat-art,
+  .cat-pie-avatar[data-speaker='brown'] .cat-brown .cat-art {
+    animation: cpa-talk 0.5s ease-in-out infinite alternate;
+  }
+
+  @keyframes cpa-talk {
+    from {
+      transform: translateY(0) scale(1);
+    }
+    to {
+      transform: translateY(-9px) scale(1.025);
+    }
+  }
+
+  .cat-pie-avatar .cat-bubble {
+    opacity: 0;
+    transform-box: fill-box;
+    transform-origin: center bottom;
+  }
+
+  .cat-pie-avatar[data-speaker='orange'] .cat-bubble-orange,
+  .cat-pie-avatar[data-speaker='white'] .cat-bubble-white,
+  .cat-pie-avatar[data-speaker='brown'] .cat-bubble-brown {
+    animation: cpa-bubble 0.55s ease-in-out infinite alternate;
+  }
+
+  @keyframes cpa-bubble {
+    from {
+      opacity: 0.72;
+      transform: translateY(3px) scale(0.96);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+
   @keyframes cpa-pie-in {
     from {
       opacity: 0;
@@ -220,14 +263,17 @@
     .cat-pie-avatar .orbit-extras,
     .cat-pie-avatar .sparkles,
     .cat-pie-avatar .sparkle,
-    .cat-pie-avatar .satellite {
+    .cat-pie-avatar .satellite,
+    .cat-pie-avatar .cat-art,
+    .cat-pie-avatar .cat-bubble {
       animation: none !important;
     }
     .cat-pie-avatar .pie-group,
     .cat-pie-avatar .cat,
     .cat-pie-avatar .orbit,
     .cat-pie-avatar .orbit-extras,
-    .cat-pie-avatar .sparkles {
+    .cat-pie-avatar .sparkles,
+    .cat-pie-avatar .cat-art {
       opacity: 1 !important;
       transform: none !important;
     }
@@ -241,7 +287,7 @@
   <div class="cat-pie-avatar__disc">
     <svg class="cat-pie-avatar__svg" focusable="false" viewBox="26 26 788 788" role="img" aria-labelledby="cpa-chartTitle cpa-chartDesc">
         <title id="cpa-chartTitle">三只猫各占三分之一的互动饼图</title>
-        <desc id="cpa-chartDesc">上方橘猫 Jimmy、左侧白狸花 Fufu、右侧狸花 Kimi 各占三分之一，每只 33.3%，每份圆心角 120°。猫头会跟随鼠标转动。</desc>
+        <desc id="cpa-chartDesc">上方橘猫 Jimmy、左侧白狸花 Fufu、右侧狸花 Kimi 各占三分之一，每只 33.3%，每份圆心角 120°。移动鼠标时猫头会跟随鼠标，鼠标静止时三只猫会互相张望。</desc>
         <defs>
           <radialGradient id="cpa-grad-orange" gradientUnits="userSpaceOnUse" cx="420" cy="420" r="335">
             <stop offset="0" stop-color="#FBE2BA"/><stop offset=".55" stop-color="#F7CA8E"/><stop offset="1" stop-color="#F0B36C"/>
@@ -436,6 +482,28 @@
 
         <!-- sparkles -->
         <g class="sparkles" aria-hidden="true"><path class="sparkle sparkle-a" style="--delay:0.2s" d="M 298.00 164.80 Q 299.15 170.85 305.20 172.00 Q 299.15 173.15 298.00 179.20 Q 296.85 173.15 290.80 172.00 Q 296.85 170.85 298.00 164.80 Z" fill="#FFFDF7" opacity="0.85"/><path class="sparkle sparkle-b" style="--delay:1.4s" d="M 556.00 163.40 Q 556.74 167.26 560.60 168.00 Q 556.74 168.74 556.00 172.60 Q 555.26 168.74 551.40 168.00 Q 555.26 167.26 556.00 163.40 Z" fill="#FFFDF7" opacity="0.85"/><path class="sparkle sparkle-c" style="--delay:0.8s" d="M 704.00 425.60 Q 705.02 430.98 710.40 432.00 Q 705.02 433.02 704.00 438.40 Q 702.98 433.02 697.60 432.00 Q 702.98 430.98 704.00 425.60 Z" fill="#FFFDF7" opacity="0.85"/><path class="sparkle sparkle-d" style="--delay:2.0s" d="M 678.00 585.60 Q 678.70 589.30 682.40 590.00 Q 678.70 590.70 678.00 594.40 Q 677.30 590.70 673.60 590.00 Q 677.30 589.30 678.00 585.60 Z" fill="#FFFDF7" opacity="0.85"/><path class="sparkle sparkle-e" style="--delay:1.1s" d="M 160.00 431.80 Q 160.99 437.01 166.20 438.00 Q 160.99 438.99 160.00 444.20 Q 159.01 438.99 153.80 438.00 Q 159.01 437.01 160.00 431.80 Z" fill="#FFFDF7" opacity="0.85"/><path class="sparkle sparkle-f" style="--delay:0.5s" d="M 154.00 587.80 Q 154.67 591.33 158.20 592.00 Q 154.67 592.67 154.00 596.20 Q 153.33 592.67 149.80 592.00 Q 153.33 591.33 154.00 587.80 Z" fill="#FFFDF7" opacity="0.85"/></g>
+
+        <!-- one little meow bubble per cat, shown while it is "speaking" -->
+        <g class="cat-bubbles" aria-hidden="true">
+          <g transform="translate(560 224)">
+            <g class="cat-bubble cat-bubble-orange">
+              <path d="M -36 -24 H 36 Q 48 -24 48 -12 V 2 Q 48 14 36 14 H 2 L -12 30 L -9 14 H -36 Q -48 14 -48 2 V -12 Q -48 -24 -36 -24 Z" fill="#FFF9EF" stroke="#3A2E23" stroke-opacity=".14" stroke-width="1.4" filter="url(#cpa-tinyShadow)"/>
+              <text x="0" y="5" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="30" font-weight="700" fill="#3A2E23">喵</text>
+            </g>
+          </g>
+          <g transform="translate(160 344)">
+            <g class="cat-bubble cat-bubble-white">
+              <path d="M -36 -24 H 36 Q 48 -24 48 -12 V 2 Q 48 14 36 14 H 9 L 12 30 L -2 14 H -36 Q -48 14 -48 2 V -12 Q -48 -24 -36 -24 Z" fill="#FFF9EF" stroke="#3A2E23" stroke-opacity=".14" stroke-width="1.4" filter="url(#cpa-tinyShadow)"/>
+              <text x="0" y="5" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="30" font-weight="700" fill="#3A2E23">喵</text>
+            </g>
+          </g>
+          <g transform="translate(680 344)">
+            <g class="cat-bubble cat-bubble-brown">
+              <path d="M -36 -24 H 36 Q 48 -24 48 -12 V 2 Q 48 14 36 14 H 2 L -12 30 L -9 14 H -36 Q -48 14 -48 2 V -12 Q -48 -24 -36 -24 Z" fill="#FFF9EF" stroke="#3A2E23" stroke-opacity=".14" stroke-width="1.4" filter="url(#cpa-tinyShadow)"/>
+              <text x="0" y="5" text-anchor="middle" font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="30" font-weight="700" fill="#3A2E23">喵</text>
+            </g>
+          </g>
+        </g>
     </svg>
   </div>
   <figcaption class="cat-pie-avatar__caption">
@@ -458,26 +526,37 @@
     if (!root) return;
 
     const cats = Array.from(root.querySelectorAll('.cat-head')).map((head) => {
+      const catEl = head.closest('.cat');
       const pivot = head.dataset.pivot.split(/\s+/).map(Number);
-      return { head, px: pivot[0], py: pivot[1], angle: 0, velocity: 0 };
+      return { key: catEl ? catEl.dataset.cat : '', head, px: pivot[0], py: pivot[1], angle: 0, velocity: 0 };
     });
     if (!cats.length) return;
+
+    const talkOrder = ['orange', 'white', 'brown'].map((key) => cats.find((cat) => cat.key === key)).filter(Boolean);
+    const speakers = talkOrder.length ? talkOrder : cats;
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const MAX_ANGLE = 0.38;
     const STIFFNESS = 130;
     const DAMPING = 15;
+    const FOLLOW_TIMEOUT = 3000;
+    const TURN_MS = 3000;
 
     let pointerX = 0;
     let pointerY = 0;
     let pointerActive = false;
     let pointerType = 'mouse';
+    let lastPointerAt = 0;
+    let wasFollowing = false;
+    let conversationStartedAt = performance.now() + 650;
+    let currentSpeaker = '';
 
     function notePointer(e) {
       pointerX = e.clientX;
       pointerY = e.clientY;
       pointerType = e.pointerType || 'mouse';
       pointerActive = true;
+      lastPointerAt = performance.now();
     }
 
     window.addEventListener('pointermove', notePointer, { passive: true });
@@ -506,16 +585,6 @@
       pointerActive = false;
     });
 
-    function idleTarget(now, rect) {
-      const t = now / 1000;
-      const cx = rect.left + rect.width / 2;
-      const cy = rect.top + rect.height / 2;
-      const radius = rect.width * 0.11;
-      const ax = Math.sin(t * 0.42 + 0.5) * 0.72 + Math.sin(t * 0.19 + 1.3) * 0.16;
-      const ay = Math.sin(t * 0.33 + 1.2) * 0.55 + Math.cos(t * 0.17 + 0.4) * 0.14;
-      return { x: cx + ax * radius, y: cy + ay * radius };
-    }
-
     let last = performance.now();
 
     function tick(now) {
@@ -523,20 +592,63 @@
       last = now;
 
       const rect = root.getBoundingClientRect();
-      let target;
+      const isTouch = pointerType === 'touch';
+      const following = pointerActive && (isTouch || now - lastPointerAt < FOLLOW_TIMEOUT);
 
-      if (pointerActive) {
-        target = { x: pointerX, y: pointerY };
-      } else if (reduceMotion) {
-        target = { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
+      if (wasFollowing && !following) conversationStartedAt = now;
+      wasFollowing = following;
+
+      let mode = 'talk';
+      if (following) mode = 'follow';
+      else if (reduceMotion) mode = 'still';
+
+      const matrices = cats.map((cat) => cat.head.getScreenCTM());
+      const pivots = cats.map((cat, i) => (matrices[i] ? new DOMPoint(cat.px, cat.py).matrixTransform(matrices[i]) : null));
+      const faces = pivots.map((point) => (point ? { x: point.x, y: point.y - rect.width * 0.1 } : null));
+      const center = { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
+
+      let targets;
+      let speaker = null;
+
+      if (mode === 'follow') {
+        const pointer = { x: pointerX, y: pointerY };
+        targets = cats.map(() => pointer);
+      } else if (mode === 'still') {
+        targets = cats.map(() => center);
       } else {
-        target = idleTarget(now, rect);
+        const elapsed = now - conversationStartedAt;
+        if (elapsed < 0) {
+          targets = cats.map(() => center);
+        } else {
+          const turnIndex = Math.floor(elapsed / TURN_MS) % speakers.length;
+          speaker = speakers[turnIndex];
+          const turnElapsed = elapsed % TURN_MS;
+          const listeners = speakers.filter((cat) => cat !== speaker);
+          const lookIndex = listeners.length ? Math.floor(turnElapsed / (TURN_MS / 2)) % listeners.length : 0;
+          const speakerLooksAt = listeners[lookIndex] || speaker;
+
+          targets = cats.map((cat) => {
+            const targetCat = cat === speaker ? speakerLooksAt : speaker;
+            const idx = cats.indexOf(targetCat);
+            return faces[idx] || center;
+          });
+        }
       }
 
-      for (const cat of cats) {
-        const matrix = cat.head.getScreenCTM();
-        if (!matrix) continue;
-        const point = new DOMPoint(cat.px, cat.py).matrixTransform(matrix);
+      const speakerKey = speaker ? speaker.key : '';
+      if (speakerKey !== currentSpeaker) {
+        currentSpeaker = speakerKey;
+        if (speakerKey) root.dataset.speaker = speakerKey;
+        else delete root.dataset.speaker;
+      }
+
+      for (let i = 0; i < cats.length; i++) {
+        const cat = cats[i];
+        const matrix = matrices[i];
+        const point = pivots[i];
+        const target = targets[i];
+        if (!matrix || !point) continue;
+
         const dx = target.x - point.x;
         const dy = target.y - point.y;
 

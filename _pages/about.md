@@ -44,6 +44,8 @@ I am proud to be a recipient of several prestigious talent awards and fellowship
 
 I am proudly a participant in a charity project called [**蓝信封行动 (Blue Letter Project)**](http://www.lanxinfeng.cn/), which supports children left behind in rural areas💖💖. I was interviewed about my involvement, and you can read the interview [here](https://mp.weixin.qq.com/s/bo23lhRF_RxtpezyHff_mQ).
 
+**I am recruiting Ph.D. students, master's students, and undergraduate interns.** Undergraduate interns must be current students at Anhui University; I warmly welcome undergraduates to join our research projects.
+
 ---
 
 我目前是安徽大学人工智能学院副教授。此前，我在韩国首尔延世大学担任博士后研究员。我的研究方向包括**计算机视觉**、**医学人工智能**、**大模型智能体** 和 **隐私保护**等。
@@ -54,6 +56,6 @@ I am proudly a participant in a charity project called [**蓝信封行动 (Blue 
 
 我参与了公益项目 [**蓝信封行动**](https://mp.weixin.qq.com/s/bo23lhRF_RxtpezyHff_mQ)，该项目致力于支持农村留守儿童💖💖。我很幸运获得了多项国内外人才项目资助，同时也入选一些省/市的高层次人才，以及IEEE Senior Member。
 
-欢迎27保研同学提前联系，欢迎报考硕士研究生。我们是一个想要变更好的团队，适合想要显著提升自己的同学。每年招生名额很少，只有1-2个，欢迎提前联系！
+**招生招聘：**我招收博士研究生、硕士研究生，以及本科生来课题组实习。本科生要求是安徽大学本校学生，非常欢迎本科同学来参加科研项目！欢迎 27 保研同学提前联系，欢迎报考硕士研究生。我们是一个想要变更好的团队，适合想要显著提升自己的同学。每年招生名额很少，只有 1-2 个，欢迎提前联系！
 
 ---

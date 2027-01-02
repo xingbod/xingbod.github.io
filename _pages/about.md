@@ -44,7 +44,7 @@ I am proud to be a recipient of several prestigious talent awards and fellowship
 
 I am proudly a participant in a charity project called [**蓝信封行动 (Blue Letter Project)**](http://www.lanxinfeng.cn/), which supports children left behind in rural areas💖💖. I was interviewed about my involvement, and you can read the interview [here](https://mp.weixin.qq.com/s/bo23lhRF_RxtpezyHff_mQ).
 
-**I am recruiting Ph.D. students, master's students, postdoctoral researchers, and undergraduate interns.** Undergraduate interns must be current students at Anhui University; I warmly welcome undergraduates to join our research projects. Ph.D. holders are welcome to contact me, especially for postdoctoral research at the intersection of medicine and engineering. Students applying through recommendation or the national entrance exam are encouraged to contact me early. We are a fast-growing team with a positive and supportive atmosphere. Students who are eager to push themselves will have a great experience here; those who prefer a more relaxed pace are also welcome—there may be a little pressure, but that is perfectly fine.
+**I am recruiting Ph.D. students, master's students, postdoctoral researchers, and undergraduate interns.** Undergraduate interns must be current students at Anhui University; I warmly welcome undergraduates to join our research projects. Students applying through recommendation or the national entrance exam are encouraged to contact me early. We are a fast-growing team with a positive and supportive atmosphere. Students who are eager to push themselves will have a great experience here; those who prefer a more relaxed pace are also welcome—there may be a little pressure, but that is perfectly fine.
 
 ---
 
@@ -56,6 +56,6 @@ I am proudly a participant in a charity project called [**蓝信封行动 (Blue 
 
 我参与了公益项目 [**蓝信封行动**](https://mp.weixin.qq.com/s/bo23lhRF_RxtpezyHff_mQ)，该项目致力于支持农村留守儿童💖💖。我很幸运获得了多项国内外人才项目资助，同时也入选一些省/市的高层次人才，以及IEEE Senior Member。
 
-<strong>招生：</strong>招收博士研究生、硕士研究生、博士后，以及本科生来课题组实习。欢迎博士联系，特别是医工交叉方向的博士后。本科生要求是安徽大学本校学生，非常欢迎本科同学来参加科研项目！欢迎保研和考研同学提前联系。我们是一个快速成长团队，氛围积极向上。想要积极拼搏的同学体验会很好，想要微躺的同学可能有点小压力但是微躺无妨。
+<strong>招生：</strong>招收博士研究生、硕士研究生、博士后，以及本科生来课题组实习。本科生要求是安徽大学本校学生，非常欢迎本科同学来参加科研项目！欢迎保研和考研同学提前联系。我们是一个快速成长团队，氛围积极向上。想要积极拼搏的同学体验会很好，想要微躺的同学可能有点小压力但是微躺无妨。
 
 ---
